@@ -1,0 +1,16 @@
+n_cities,comparison,mean_difference,p_value,p_holm,significant,better
+10,Hill Climbing vs Simulated Annealing,0.0,1.0,1.0,False,no clear winner
+10,Hill Climbing vs Tabu Search,0.0,1.0,1.0,False,no clear winner
+10,Simulated Annealing vs Tabu Search,0.0,1.0,1.0,False,no clear winner
+20,Hill Climbing vs Simulated Annealing,0.033,0.010560707672071474,0.021121415344142948,True,Simulated Annealing
+20,Hill Climbing vs Tabu Search,0.079,0.0001576979136171381,0.0004730937408514143,True,Tabu Search
+20,Simulated Annealing vs Tabu Search,0.046,0.022949709411095993,0.022949709411095993,True,Tabu Search
+30,Hill Climbing vs Simulated Annealing,21.502,1.0240807151176453e-05,2.0481614302352905e-05,True,Simulated Annealing
+30,Hill Climbing vs Tabu Search,22.005,1.0244548320770264e-07,3.073364496231079e-07,True,Tabu Search
+30,Simulated Annealing vs Tabu Search,0.503,0.8553925973334704,0.8553925973334704,False,no clear winner
+40,Hill Climbing vs Simulated Annealing,30.954,8.326023817062378e-07,2.4978071451187134e-06,True,Simulated Annealing
+40,Hill Climbing vs Tabu Search,28.507,1.597777009010315e-05,3.19555401802063e-05,True,Tabu Search
+40,Simulated Annealing vs Tabu Search,-2.447,0.25363154442918634,0.25363154442918634,False,no clear winner
+50,Hill Climbing vs Simulated Annealing,10.116,0.054921628907322884,0.13472162559628487,False,no clear winner
+50,Hill Climbing vs Tabu Search,8.055,0.044907208532094955,0.13472162559628487,False,no clear winner
+50,Simulated Annealing vs Tabu Search,-2.061,0.46454504504799843,0.46454504504799843,False,no clear winner

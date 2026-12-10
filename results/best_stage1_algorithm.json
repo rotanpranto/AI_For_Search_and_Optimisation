@@ -1,0 +1,11 @@
+{
+  "algorithm": "Simulated Annealing",
+  "parameters": {
+    "neighbourhood": "2-opt",
+    "t0": 10.0,
+    "alpha": 0.9995
+  },
+  "max_evals": 20000,
+  "n_runs": 30,
+  "base_seed": 42
+}

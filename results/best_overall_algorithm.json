@@ -1,0 +1,15 @@
+{
+  "recommended": "Simulated Annealing",
+  "stage1_algorithm": "Simulated Annealing",
+  "stage1_parameters": {
+    "neighbourhood": "2-opt",
+    "t0": 10.0,
+    "alpha": 0.9995
+  },
+  "ga_parameters": {
+    "pop_size": 20,
+    "mutation_rate": 0.7,
+    "crossover": "OX",
+    "mutation": "inversion"
+  }
+}

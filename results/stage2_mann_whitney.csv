@@ -1,0 +1,6 @@
+n_cities,GA_mean,SA_mean,p_value,A12_GA_shorter,verdict
+10,290.3068,290.3068,1.0,0.5,no significant difference
+20,386.5019,386.4888,0.012,0.467,Simulated Annealing better
+30,471.2777,458.9659,0.0017,0.273,Simulated Annealing better
+40,516.2484,501.8248,0.0081,0.303,Simulated Annealing better
+50,603.6038,587.1416,0.0006,0.24,Simulated Annealing better
